@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>TikTok Authorization — SWNT Video Service</title></head>
+<body style="font-family:system-ui,Arial,sans-serif;text-align:center;padding:48px 20px;color:#14213d">
+<h1>SWNT Video Service</h1>
+<p id="msg">Processing TikTok authorization…</p>
+<script>
+const p = new URLSearchParams(location.search);
+document.getElementById('msg').textContent = p.get('code')
+  ? 'Authorization received. You can close this page and return to SWNT Video Service.'
+  : 'No authorization code found. Please start the connection from SWNT Video Service.';
+</script>
+</body></html>
